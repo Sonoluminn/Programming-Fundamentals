@@ -1,3 +1,4 @@
+#function for adding two inputted integers (edited by Josh. H)
 def sum(a, b):
     return (a + b)
 
